@@ -1,0 +1,21 @@
+# temporary files
+*.tmp
+*.swp
+*.swo
+
+# logs
+*.log
+
+# binaries
+*.out
+*.o
+*.a
+
+# backups
+*~
+
+# macOS
+.DS_Store
+
+# vim
+*.vim
